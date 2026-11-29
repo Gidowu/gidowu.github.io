@@ -56,11 +56,11 @@ I made a paper prototype to figure out where each component would go and how I w
 
 **Right side (outside):** The Arduino, Vibe Board, LEDs, battery, and connecting snaps are on the outside of the cozy. The Vibe Board, both LEDs, and the closure snap share a negative connection. I connected the Vibe Board to pin 11, the red LED to ~A8, and the blue LED to ~A7. The four extra snaps on the left are for connecting the Study Timer Pouch.
 
-<!-- Add photo of the outside paper prototype here -->
+[![Cup Cozy paper prototype, right side (outside), showing the Arduino, Vibe Board, red and blue LEDs, battery, closure snap and the four Pouch snaps](/assets/img/cup-cozy-outside.png)](/assets/img/cup-cozy-outside.png)
 
 **Wrong side (inside):** I placed the temperature sensor on the inside so that it could touch the mug directly. The sensor has three connections: positive, negative, and signal (A5). I also connected one half of the closure snap to A4. When I wrap the cozy around the mug, this snap meets the negative snap on the other end and closes the switch.
 
-<!-- Add photo of the inside paper prototype here -->
+[![Cup Cozy paper prototype, wrong side (inside), showing the temperature sensor, its three connections to the Arduino, and the A4 snap](/assets/img/cup-cozy-inside.png)](/assets/img/cup-cozy-inside.png)
 
 ## Alligator Clip Prototype
 
@@ -70,7 +70,7 @@ Once I had both inputs working, I added the red LED, blue LED, and Vibe Board. T
 
 The photo below shows my alligator clip prototype working with the red LED on.
 
-<!-- Add photo of the working alligator clip prototype here -->
+[![Cup Cozy alligator clip prototype with the temperature sensor, Vibe Board and LEDs clipped to the Arduino, and the red LED lit](/assets/img/cozy-alligator-working.jpg)](/assets/img/cozy-alligator-working.jpg)
 
 ## Testing the Cup Cozy
 
@@ -80,13 +80,13 @@ Based on these readings, I decided to use 260 and above for hot drinks and 225 a
 
 **Hot drink:** I wrapped the cozy around a mug containing hot water. The sensor reading went above 300, so the red LED turned on at full brightness. The Vibe Board also buzzed once to let me know that the drink was hot.
 
-<!-- Add photo of the cozy with the red LED on here -->
+[![Cup Cozy around a mug of hot water with the red LED glowing](/assets/img/cozy-hot.jpg)](/assets/img/cozy-hot.jpg)
 
 **Cooling down:** Instead of having both LEDs turn off when the temperature is between the two limits, I decided to use what we learned about PWM in class. As the temperature goes down, the red LED gets dimmer and the blue LED gets brighter. I like this approach because I can see the drink cooling down rather than waiting for the blue LED to suddenly turn on.
 
 **Cooled off:** I also tested the cozy with cold water from the fridge. The sensor reading was about 184, so the blue LED turned on at full brightness while the red LED stayed off.
 
-<!-- Add photo of the cozy with the blue LED on here -->
+[![Cup Cozy around a mug of cold water with the blue LED glowing](/assets/img/cozy-cool.jpg)](/assets/img/cozy-cool.jpg)
 
 ## Two Tips for My Past Self
 
