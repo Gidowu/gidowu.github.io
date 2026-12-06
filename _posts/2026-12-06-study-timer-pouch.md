@@ -79,6 +79,6 @@ The photo below shows my alligator clip prototype working.
 
 ## Two Tips for My Past Self
 
-**Tip for my past self #1:** Test the components together, not just separately. My button, LED, and buzzer worked fine on their own. However, when I tried to make the buzzer tick while the LED was fading, the LED did not fade properly. I fixed this by using digitalWrite() instead of tone() for the short buzzer tick. Testing everything together earlier would have helped me find this problem before sewing.
+**Tip for my past self #1:** Test the components together, not just separately. My button, LED, and buzzer worked fine on their own. However, when I tried to make the buzzer tick while the LED was fading, the LED did not fade properly. 
 
 **Tip for my past self #2:** Pin your parts down and take a photo before you sew. Once the buzzer, button, and LED were pinned, I could see right away if any of them were too close together. It is much easier to move a pin than to undo a line of conductive thread.
