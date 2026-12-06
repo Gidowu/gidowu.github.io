@@ -83,13 +83,3 @@ The photo below shows my alligator clip prototype working.
 
 **Tip for my past self #2:** Pin your parts down and take a photo before you sew. Once the buzzer, button, and LED were pinned, I could see right away if any of them were too close together. It is much easier to move a pin than to undo a line of conductive thread.
 
-## Resources
-
-- SparkFun, [LilyPad Basics: E-Sewing](https://learn.sparkfun.com/tutorials/lilypad-basics-e-sewing)
-- SparkFun, [Sewing with Conductive Thread](https://learn.sparkfun.com/tutorials/sewing-with-conductive-thread)
-- SparkFun, [LilyPad USB Plus Hookup Guide](https://learn.sparkfun.com/tutorials/lilypad-usb-plus-hookup-guide)
-- Arduino, [tone() Reference](https://www.arduino.cc/reference/en/language/functions/advanced-io/tone/)
-- My earlier blog post, [Jammin](https://gidowu.github.io/2026-10-25-jammin/)
-- COMP 103 Electronic Textiles class slides on digital inputs, PWM, and buzzers.
-
-The paper prototypes and project photos are my own.
