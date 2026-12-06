@@ -47,13 +47,13 @@ I made a paper prototype to figure out where each component would go and how the
 
 **Right side (front):** The buzzer, button, and green LED are on the front of the Pouch. I left some space between the components so that they would not touch each other.
 
-<!-- Add photo of the front paper prototype here -->
+[![Study Timer Pouch paper prototype, right side (front), showing the buzzer, button and green LED](/assets/img/study-timer-pouch-front.png)](/assets/img/study-timer-pouch-front.png)
 
 **Wrong side (back):** The four snaps and the conductive thread connections are on the back. I connected the positive side of the buzzer to A2, the signal of the button to A3, and the positive side of the green LED to ~6. All three components share the same negative connection.
 
 The dashed circle in my drawing represents the Arduino on the Cup Cozy. I included it to show which Arduino pins the four snaps connect to.
 
-<!-- Add photo of the back paper prototype here -->
+[![Study Timer Pouch paper prototype, wrong side (back), showing the four snaps, the thread paths and the Arduino pins they touch](/assets/img/study-timer-pouch-back.png)](/assets/img/study-timer-pouch-back.png)
 
 ## Alligator Clip Prototype
 
@@ -63,17 +63,17 @@ Testing each component separately made it easier to find problems before putting
 
 The photo below shows my alligator clip prototype working.
 
-<!-- Add photo of the working alligator clip prototype here -->
+[![Study Timer Pouch alligator clip prototype with the buzzer and green LED clipped to the Arduino and the LED lit](/assets/img/pouch-alligator-working.jpg)](/assets/img/pouch-alligator-working.jpg)
 
 ## Testing the Study Timer Pouch
 
 **Waiting:** When the timer is not running, the green LED is off and the buzzer is quiet. Nothing happens until I press the button.
 
-<!-- Add photo of the Pouch with the LED off here -->
+[![Study Timer Pouch with the green LED off while it waits for the button](/assets/img/pouch-off.jpg)](/assets/img/pouch-off.jpg)
 
 **Timer running:** When I press the button, the green LED starts fading in and out, and the buzzer makes a short tick about once every second. I used a 10-second timer during testing so that I would not have to wait 25 minutes every time I made a change to the code.
 
-<!-- Add photo of the Pouch with the green LED on here -->
+[![Study Timer Pouch with the green LED lit while the timer is running](/assets/img/pouch-on.jpg)](/assets/img/pouch-on.jpg)
 
 **Time is up:** When the timer ends, the green LED turns off and the buzzer plays a short tune to remind me to take a break. The program then waits for another button press.
 
@@ -82,4 +82,3 @@ The photo below shows my alligator clip prototype working.
 **Tip for my past self #1:** Test the components together, not just separately. My button, LED, and buzzer worked fine on their own. However, when I tried to make the buzzer tick while the LED was fading, the LED did not fade properly. I fixed this by using digitalWrite() instead of tone() for the short buzzer tick. Testing everything together earlier would have helped me find this problem before sewing.
 
 **Tip for my past self #2:** Pin your parts down and take a photo before you sew. Once the buzzer, button, and LED were pinned, I could see right away if any of them were too close together. It is much easier to move a pin than to undo a line of conductive thread.
-
