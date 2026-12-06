@@ -20,10 +20,6 @@ Unlike the Cup Cozy, the Study Timer Pouch does not have its own Arduino. I desi
 
 **How the program works:** I used a while loop to keep the timer running while changing the brightness of the LED and making the buzzer tick. The loop uses a delay of 20 milliseconds between steps. I used a long instead of an int to store the number of steps because a 25-minute timer requires 75,000 steps, which is too large for an int on this Arduino.
 
-One problem I had was that using tone() for the buzzer tick affected the LED fading. To fix this, I used digitalWrite() to turn the buzzer pin on and off quickly. I still used tone() to play the tune at the end because the LED is already off by then.
-
-For the tune, I used two arrays to store the notes and their lengths, similar to what I did in my Jammin assignment. I set the timer to 10 seconds for testing, but I can change it to 25 minutes by changing one number.
-
 ## Materials
 
 - Purple felt (3 inches by 5 inches)
